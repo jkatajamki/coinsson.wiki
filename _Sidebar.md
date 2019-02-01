@@ -1,1 +1,1 @@
-"Style Guidelines"
+["Style Guidelines"](Guidelines)
